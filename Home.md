@@ -4,6 +4,6 @@
 
 + [MVP List](mvp-list)
 + [Wireframe](wireframe)
-+ [Technologies](technologies)
-+ [Timeline](implementation-timeline)
++ [Technologies](Technologies)
++ [Timeline](Timeline)
 + [Bonus](bonus-features)
